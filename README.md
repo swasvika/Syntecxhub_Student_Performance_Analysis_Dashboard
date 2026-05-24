@@ -1,0 +1,2 @@
+# Syntecxhub_Student_Performance_Analysis_Dashboard
+Student Performance Analysis Dashboard using Power BI-Internship Project
